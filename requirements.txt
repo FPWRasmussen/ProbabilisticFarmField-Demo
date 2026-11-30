@@ -1,0 +1,8 @@
+torch>=2.4
+numpy>=2.0
+scipy>=1.14
+shapely>=2.0
+matplotlib>=3.8
+flask>=3.0
+py_wake==2.6.20
+oowl==0.1.1

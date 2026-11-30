@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+WakeModels/ProbabilisticFarmField/outputs/
+pff_demo_data.zip
+explorer.log
+.ipynb_checkpoints/
